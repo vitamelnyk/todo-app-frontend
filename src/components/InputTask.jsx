@@ -11,9 +11,14 @@ export function InputTask() {
 
     async function addTask() {
         try {
-            const response = await axios.post('https://todo-app-backend-k74t.onrender.com/api/tasks', {
+            const response = await axios.post('https://todo-app-backend-sz67.onrender.com/api/tasks', {
                 title: inputText
-            });
+            }, {
+                headers: {
+                    Authorization: `Bearer ${localStorage.getItem('token')}`
+                }
+            }
+            );
             if (response.status === 200 || response.status === 201) {
                 notyf.success(response.data.message || 'Task created!');
                 setInputText('');

@@ -8,7 +8,11 @@ export function TaskList() {
     const [tasks, setTasks] = useState([])
     useEffect(() => {
         async function fetchTasks() {
-            const response = await axios.get('https://todo-app-backend-k74t.onrender.com/api/tasks')
+            const response = await axios.get('https://todo-app-backend-sz67.onrender.com/api/tasks', {
+                headers: {
+                    Authorization: `Bearer ${localStorage.getItem('token')}`
+                }    
+            })
             setTasks(response.data)
         }
         fetchTasks()

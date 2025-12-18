@@ -3,11 +3,19 @@ import './Task.css';
 
 export function Tasks({ tasks }) {
     async function completionTask(taskId) {
-        await axios.put(`https://todo-app-backend-k74t.onrender.com/api/tasks/${taskId}`)
+        await axios.put(`https://todo-app-backend-sz67.onrender.com/api/tasks/${taskId}`, {}, {
+            headers: {
+                Authorization: `Bearer ${localStorage.getItem('token')}`
+            }
+        })
     }
 
     async function deleteTask(taskId) {
-        await axios.delete(`https://todo-app-backend-k74t.onrender.com/api/tasks/${taskId}`);
+        await axios.delete(`https://todo-app-backend-sz67.onrender.com/api/tasks/${taskId}`, {
+            headers: {
+                Authorization: `Bearer ${localStorage.getItem('token')}`
+            }
+        });
     }
 
     function deleteButton(taskId) {
