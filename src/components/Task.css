@@ -1,0 +1,91 @@
+.all-tasks-container {
+    margin-top: 30px;
+}
+
+.task-container {
+    /*background-color: rgb(238, 233, 233);*/
+    border: solid 1px rgb(192, 190, 190);
+    padding: 12px 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 350px;
+}
+
+.circle-task {
+    display: flex;
+    align-items: center;
+    /* align-items: center; */
+    gap: 15px;
+}
+
+.text-task {
+    /*display: inline-block;*/
+    width: 200px;
+    word-wrap: break-word
+}
+
+.text-not-task {
+    width: 200px;
+    word-wrap: break-word;
+    color: gray;
+}
+
+.delete-button {
+    border: none;
+    border-radius: 50%;
+    padding: 8px 8px;
+    cursor: pointer;
+    display: flex;
+    background-color: rgb(192, 190, 190);
+}
+
+.delete-button:hover {
+    background-color: rgb(202, 76, 76);
+    color : white;
+}
+
+.circle-done-container {
+    fill: rgb(19, 156, 19);
+}
+
+.completed-container {
+    stroke: white;
+}
+
+.circle-not-container {
+    fill: rgb(192, 190, 190);
+}
+
+.complate-task {
+    display: flex;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/*.complate-task {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: rgb(19, 156, 19);
+    margin-left: 10px;
+    border-radius: 50%;
+} */
+
+/* .renaim-button {
+    border: none;
+    border-radius: 6px;
+    padding: 7px 12px;
+    cursor: pointer;
+} */
+
+/* .renaim-button:hover {
+    background-color: rgb(103, 218, 103);
+} */
+
+/* .button-container-task {
+    display: flex;
+    justify-content: space-between;
+} */
